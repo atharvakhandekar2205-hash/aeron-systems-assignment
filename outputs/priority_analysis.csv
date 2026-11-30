@@ -1,0 +1,9 @@
+station_id,invalid_temperature,invalid_humidity,duplicate_events,gap_events,abrupt_change_events,remaining_flatline_events,priority_score
+S05,0,451,0,0,4,3,51.7
+S08,0,0,1,1,6,1,15.2
+S06,0,0,1,0,6,3,12.6
+S03,2,0,0,0,4,1,10.2
+S02,0,0,0,0,4,0,6.0
+S01,0,0,0,0,4,0,6.0
+S04,0,0,0,0,3,0,4.5
+S07,0,0,0,0,3,0,4.5

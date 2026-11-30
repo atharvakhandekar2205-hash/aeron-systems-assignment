@@ -1,0 +1,124 @@
+ASSIGNMENT
+AI RESEARCH ENGINEER INTERN
+DEADLINE
+48 hours
+EFFORT
+About 10–12 hours
+INDEX
+01 AT A GLANCE 03
+02 WHY THIS ASSIGNMENT LOOKS THE WAY IT DOES 04
+03 THE SITUATION 04
+04 WHAT TO HAND IN 05
+4.1 A checker (code) 05
+4.2 A one-page network health report 05
+4.3 DECISIONS.md 06
+05 HOW TO SUBMIT 07
+06 GROUND RULES 07
+CONTENTS
+AERON SYSTEMS 02
+AT A GLANCE
+48 H
+DEADLINE
+48 hours after this assignment is shared with you.
+Commits after the deadline are not looked at.
+ROLE AI Research Engineer Intern
+EXPECTED EFFORT About 10–12 hours.
+DATA 8 stations, six weeks. Linked in your invitation email. Do not commit or share it.
+TOOLS Free tools only. AI use is expected.
+HAND IN Checker, report, DECISIONS.md in a public GitHub repo named firstname-lastname,
+with ai_logs/ and a 3-minute recording.
+SUBMIT Submission form
+WITH Name, college, email, phone and repository link
+AT A GLANCE
+AERON SYSTEMS 03
+WHY THIS ASSIGNMENT LOOKS THE WAY IT DOES
+Anyone can now get a working app out of a chatbot in an afternoon. We use AI all day,
+and you should use it here too. What we are hiring for is the part that is still hard:
+understanding a messy real-world problem, deciding what is true, and being able to
+defend your decisions. This assignment is small on purpose. We would rather see one
+thing done with care than many things done by default.
+THE SITUATION
+A volunteer-run network of 8 school and community weather stations has sent in six weeks of data (the data pack,
+linked in your invitation email). Each station logs temperature, humidity, pressure, wind, rain and sunlight every 10
+minutes, plus the raw GPS sentences its receiver puts out. There is also a notebook of volunteers' maintenance
+notes. Nobody has checked this data.
+On Monday the network coordinator, a retired teacher who is not a data person, has to decide two things: which data
+is good enough for the network's spring climate summary, and where to send the one volunteer technician next week.
+Your job is to help them decide well.
+TEMPERATURE HUMIDITY PRESSURE WIND RAIN SUNLIGHT GPS SENTENCES
+MAINTENANCE NOTES
+MONDAY, THE COORDINATOR DECIDES
+01 WHICH DATA IS GOOD ENOUGH FOR
+THE SPRING CLIMATE SUMMARY?
+02 WHERE TO SEND THE ONE VOLUNTEER
+TECHNICIAN NEXT WEEK?
+THE BRIEF
+AERON SYSTEMS 04
+WHAT TO HAND IN
+1 A CHECKER (code)
+A program that reads the data pack and writes flags.csv, with one row per problem you think is real:
+COLUMN MEANING
+station_id e.g. S03
+channel a column name from the data (e.g. temp_c), or all, or metadata
+start_utc, end_utc when the problem starts and ends (YYYY-MM-DD HH:MM)
+issue a few words
+action exclude, correct or keep (keep = looks odd but is real)
+note one sentence of evidence; if correct, say how
+Any language, any free libraries. It must run with one command that takes the pack's folder as an argument
+and writes flags.csv into the folder you run it from. It must also work on another pack in the same format (we will
+run it on one it has not seen). Do not commit the data pack to your repository.
+2 A ONE-PAGE NETWORK HEALTH REPORT (two pages at most)
+Written for the coordinator, as report.html or report.pdf at the root of your repository, printable on A4. It should
+answer their two questions and show only what they need to act. How it looks and reads is part of the
+assignment. If it looks like the first thing a chatbot gives you, that counts against it. We want to see your
+judgement and your hand in it.
+WHAT TO HAND IN
+AERON SYSTEMS 05
+3 DECISIONS.md (at most 1½ pages), in your own words
+You may use AI for the code. Write this part yourself; we will talk it through with you.
+01 The visit. The technician has one hour at one station next week. Which station, what exactly do they do,
+and what do they check first? Why that station and not the second-best one?
+02 Your least certain call. Pick the decision in flags.csv you are least sure about. What is the evidence
+each way, and what single piece of information would settle it?
+03 Where the AI was wrong. Give one or two moments where an AI tool gave you something plausible but
+wrong (code, an explanation, a threshold). Quote it briefly and say how you noticed.
+04 Next year. The same checker has to run unattended on 500 stations, and nobody will read every flag.
+What do you change, what do you drop, and what would you refuse to automate?
+05 By hand. Without code or AI, work out roughly at what UTC time the sun is highest at station S04 on 20
+March 2025. Show your working in a few lines and say what it is useful for here.
+WHAT TO HAND IN
+AERON SYSTEMS 06
+HOW TO SUBMIT
+GROUND RULES
+We are not counting features or lines of code. Being right and knowing why matters more than doing a
+lot, and telling us honestly what you are unsure of is a strength. Good luck, and have fun with it.
+SUBMITTING
+A public GitHub repository named firstname-lastname (for example asha-kulkarni). At its root: the code,
+DECISIONS.md, the report, your flags.csv for the pack, and a short README.md (how to run it, what each check does,
+what you did not get to). The README starts with four lines: your full name, your email, the video link, and
+Run: <your one command>.
+Commit as you go. We want to see how the work developed, not a single upload at the end.
+A folder ai_logs/ with complete exports of your AI chats, from the first prompt on (ChatGPT/Gemini share links or
+PDFs, Copilot chat JSON, and so on). Messy is fine. Don't tidy them: we want to see how you worked, including
+the dead ends.
+A 3-minute screen recording with your voice (an unlisted YouTube or Drive link in the README; phone or free
+screen recorder is fine). Open the data and show us the evidence for the flag you are proudest of and for the one
+you are least sure of. No slides, no editing needed.
+Fill in the submission form before the deadline. It asks for your name, college, email, phone and repository link.
+Commits after the deadline are not looked at.
+Free tools only. Python or any other language, free AI tiers (ChatGPT, Gemini, Copilot with the GitHub Student
+Pack, and so on), GitHub, a browser. You do not need to pay for anything.
+The data pack is for this assignment only. Please don't share it or your solution before the deadline.
+If something in this brief is ambiguous, make a sensible assumption and write it down. That is part of the job.
+AERON SYSTEMS 07
+https://docs.google.com/forms/d/e/1FAIpQLSdCsGD02h3RKokN4_Z-zMNzMwcV8eD8YtM56rXKXy8Bg4Gtsw/viewform?usp=sharing&ouid=101060328800031321516
+W1 W2 W3 W4 W5 W6
+S01
+S02
+S03
+S04
+S05
+S06
+S07
+S08
+AERONSYSTEMS.COM

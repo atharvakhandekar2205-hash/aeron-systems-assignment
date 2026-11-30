@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Datasets and unrelated project files
+data/
+*.zip
+*.parquet
+
+# Backups
+backup_before_final/
+
+# Temporary files
+*.log

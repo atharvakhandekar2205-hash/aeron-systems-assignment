@@ -1,0 +1,6 @@
+issue,action,count
+Duplicate timestamps,keep,2
+Missing 10-minute observations,keep,1
+Outside broad physical screening range,review,2
+Possible sensor flatline,keep,8
+Unusual abrupt changes,keep,34

@@ -1,0 +1,48 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S01,pressure_hpa,2025-03-01 15:10,2025-04-11 14:10,Unusual abrupt changes,keep,15 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S01,wind_kmh,2025-03-14 18:00,2025-03-24 14:50,Unusual abrupt changes,keep,5 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S01,wind_dir_deg,2025-03-01 22:40,2025-04-11 01:20,Unusual abrupt changes,keep,34 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S01,ghi_wm2,2025-03-01 00:20,2025-04-11 23:20,Unusual abrupt changes,keep,772 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S02,pressure_hpa,2025-03-21 17:20,2025-03-21 17:20,Unusual abrupt changes,keep,1 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S02,wind_kmh,2025-03-04 19:10,2025-03-23 16:20,Unusual abrupt changes,keep,14 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S02,wind_dir_deg,2025-03-02 00:50,2025-04-11 22:40,Unusual abrupt changes,keep,177 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S02,ghi_wm2,2025-03-01 00:20,2025-04-11 23:40,Unusual abrupt changes,keep,1087 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S03,temp_c,2025-03-12 03:40,2025-04-08 09:50,Outside broad physical screening range,review,2 values outside -60 to 60. Confirm sensor specifications.
+S03,temp_c,2025-03-18 06:10,2025-03-21 14:00,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S03,temp_c,2025-03-05 14:20,2025-04-08 10:00,Unusual abrupt changes,keep,9 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S03,wind_kmh,2025-03-04 00:40,2025-04-09 20:00,Unusual abrupt changes,keep,39 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S03,wind_dir_deg,2025-03-01 15:30,2025-04-11 15:40,Unusual abrupt changes,keep,192 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S03,ghi_wm2,2025-03-01 00:10,2025-04-11 23:30,Unusual abrupt changes,keep,1047 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S04,wind_kmh,2025-03-18 22:00,2025-03-24 16:00,Unusual abrupt changes,keep,3 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S04,wind_dir_deg,2025-03-01 00:40,2025-04-11 02:20,Unusual abrupt changes,keep,178 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S04,ghi_wm2,2025-03-01 00:10,2025-04-11 22:50,Unusual abrupt changes,keep,1100 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S05,rh_pct,2025-03-07 12:10,2025-03-11 00:00,Outside broad physical screening range,review,451 values outside 0 to 100. Confirm sensor specifications.
+S05,rh_pct,2025-03-08 03:20,2025-03-08 05:50,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S05,rh_pct,2025-03-10 17:30,2025-03-10 20:40,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S05,rh_pct,2025-03-30 04:40,2025-03-30 06:40,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S05,rh_pct,2025-03-11 00:10,2025-03-11 00:10,Unusual abrupt changes,keep,1 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S05,wind_kmh,2025-03-01 02:30,2025-04-04 22:10,Unusual abrupt changes,keep,6 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S05,wind_dir_deg,2025-03-02 18:20,2025-04-11 20:10,Unusual abrupt changes,keep,278 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S05,ghi_wm2,2025-03-01 15:10,2025-04-11 22:40,Unusual abrupt changes,keep,698 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S06,all,2025-03-24 10:10,2025-03-24 16:00,Duplicate timestamps,keep,72 rows have timestamps already present. Resolve before aggregation.
+S06,rh_pct,2025-03-29 23:00,2025-03-30 01:10,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S06,rain_mm,2025-03-14 13:00,2025-03-14 14:50,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S06,ghi_wm2,2025-03-24 02:10,2025-03-24 10:10,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S06,temp_c,2025-03-24 10:10,2025-03-24 16:00,Unusual abrupt changes,keep,57 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S06,rh_pct,2025-03-04 00:20,2025-03-24 16:00,Unusual abrupt changes,keep,65 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S06,pressure_hpa,2025-03-24 10:10,2025-03-24 16:00,Unusual abrupt changes,keep,57 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S06,wind_kmh,2025-03-04 20:30,2025-03-19 16:00,Unusual abrupt changes,keep,16 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S06,wind_dir_deg,2025-03-02 17:10,2025-04-11 11:40,Unusual abrupt changes,keep,296 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S06,ghi_wm2,2025-03-01 00:10,2025-04-11 17:50,Unusual abrupt changes,keep,780 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S07,wind_kmh,2025-03-01 00:10,2025-03-25 00:50,Unusual abrupt changes,keep,120 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S07,wind_dir_deg,2025-03-01 13:40,2025-04-11 14:20,Unusual abrupt changes,keep,411 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S07,ghi_wm2,2025-03-01 00:10,2025-04-11 23:40,Unusual abrupt changes,keep,1069 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S08,all,2025-04-05 00:00,2025-04-05 23:50,Duplicate timestamps,keep,288 rows have timestamps already present. Resolve before aggregation.
+S08,all,2025-03-16 14:00,2025-03-18 01:30,Missing 10-minute observations,keep,214 expected timestamps are absent. No values have been imputed.
+S08,rain_mm,2025-03-29 23:20,2025-03-30 02:10,Possible sensor flatline,keep,At least 12 consecutive unchanged readings. Could be genuine stable conditions; inspect logger.
+S08,temp_c,2025-03-18 01:40,2025-03-18 01:40,Unusual abrupt changes,keep,1 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S08,rh_pct,2025-03-18 01:40,2025-03-18 01:40,Unusual abrupt changes,keep,1 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S08,pressure_hpa,2025-03-18 01:40,2025-03-18 01:40,Unusual abrupt changes,keep,1 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S08,wind_kmh,2025-03-03 22:10,2025-04-10 00:20,Unusual abrupt changes,keep,33 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S08,wind_dir_deg,2025-03-01 06:50,2025-04-10 22:10,Unusual abrupt changes,keep,271 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.
+S08,ghi_wm2,2025-03-01 00:10,2025-04-11 23:50,Unusual abrupt changes,keep,1575 large first differences against robust MAD threshold {threshold:.3f}. Weather events may be genuine.

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aeron | Environmental Data Intelligence</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#09111f;color:#e8eef7;font-family:Arial,sans-serif}
+header{padding:40px 6%;background:#101d30;border-bottom:1px solid #263750}
+header h1{color:#b9f36c;font-size:30px;letter-spacing:2px}
+header p{color:#aab9ce}
+main{max-width:1250px;margin:auto;padding:30px 20px}
+h2{color:#b9f36c;margin-top:38px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.card{background:#15243a;padding:23px;border-radius:12px;border:1px solid #263750}
+.card span{color:#aab9ce;font-size:13px}
+.card strong{display:block;font-size:29px;margin-top:12px;color:#b9f36c}
+.panel{background:#15243a;padding:22px;border-radius:12px;margin-top:20px;overflow-x:auto}
+.data-table{width:100%;border-collapse:collapse;font-size:13px}
+.data-table th{color:#b9f36c;text-align:left;background:#20334d}
+.data-table td,.data-table th{padding:12px;border-bottom:1px solid #31445d}
+.data-table tr:hover{background:#20334d}
+.notice{padding:20px;background:#1b3042;border-left:4px solid #b9f36c;border-radius:7px;line-height:1.7}
+footer{padding:30px;text-align:center;color:#8da0b8}
+</style>
+</head>
+<body>
+<header>
+<h1>AERON / DATA INTELLIGENCE</h1>
+<p>RIDGELINE ENVIRONMENTAL MONITORING | DATA QUALITY ASSESSMENT</p>
+<p>Automated screening and station inspection intelligence</p>
+</header>
+<main>
+<h2>Executive Overview</h2>
+<div class="cards">
+<div class="card"><span>Stations analyzed</span><strong>8</strong></div>
+<div class="card"><span>Total observations</span><strong>48,314</strong></div>
+<div class="card"><span>Remaining flags</span><strong>47</strong></div>
+<div class="card"><span>Temperature violations</span><strong>2</strong></div>
+<div class="card"><span>Humidity violations</span><strong>451</strong></div>
+</div>
+
+<h2>Inspection Recommendation</h2>
+<div class="notice">
+<b>First inspection candidate: S05</b><br>
+Weighted screening priority: 51.7<br>
+This ranking is a heuristic for investigation, not a probability of station failure.
+Verify raw measurements, sensor specifications, logger operation and maintenance records before taking corrective action.
+</div>
+
+<h2>Station Performance</h2>
+<div class="panel"><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>station_id</th>
+      <th>observations</th>
+      <th>start_utc</th>
+      <th>end_utc</th>
+      <th>flags</th>
+      <th>exclude</th>
+      <th>keep</th>
+      <th>gap_events_x</th>
+      <th>invalid_temperature</th>
+      <th>invalid_humidity</th>
+      <th>duplicate_events</th>
+      <th>gap_events_y</th>
+      <th>abrupt_change_events</th>
+      <th>remaining_flatline_events</th>
+      <th>priority_score</th>
+      <th>inspection_rank</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S01</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>76</td>
+      <td>0</td>
+      <td>76</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>0</td>
+      <td>6.0</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>S02</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>66</td>
+      <td>0</td>
+      <td>66</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>0</td>
+      <td>6.0</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>S03</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>67</td>
+      <td>1</td>
+      <td>66</td>
+      <td>0</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>1</td>
+      <td>10.2</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>S04</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>65</td>
+      <td>0</td>
+      <td>65</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>3</td>
+      <td>0</td>
+      <td>4.5</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>S05</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>67</td>
+      <td>1</td>
+      <td>66</td>
+      <td>0</td>
+      <td>0</td>
+      <td>451</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>3</td>
+      <td>51.7</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>S06</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 17:50</td>
+      <td>71</td>
+      <td>0</td>
+      <td>71</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0</td>
+      <td>6</td>
+      <td>3</td>
+      <td>12.6</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>S07</td>
+      <td>6048</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>68</td>
+      <td>0</td>
+      <td>68</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>3</td>
+      <td>0</td>
+      <td>4.5</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>S08</td>
+      <td>5978</td>
+      <td>2025-03-01 00:00</td>
+      <td>2025-04-11 23:50</td>
+      <td>68</td>
+      <td>0</td>
+      <td>68</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>6</td>
+      <td>1</td>
+      <td>15.2</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<h2>Inspection Priority Analysis</h2>
+<div class="panel"><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>station_id</th>
+      <th>invalid_temperature</th>
+      <th>invalid_humidity</th>
+      <th>duplicate_events</th>
+      <th>gap_events</th>
+      <th>abrupt_change_events</th>
+      <th>remaining_flatline_events</th>
+      <th>priority_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>S05</td>
+      <td>0</td>
+      <td>451</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>3</td>
+      <td>51.7</td>
+    </tr>
+    <tr>
+      <td>S08</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>1</td>
+      <td>6</td>
+      <td>1</td>
+      <td>15.2</td>
+    </tr>
+    <tr>
+      <td>S06</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>0</td>
+      <td>6</td>
+      <td>3</td>
+      <td>12.6</td>
+    </tr>
+    <tr>
+      <td>S03</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>1</td>
+      <td>10.2</td>
+    </tr>
+    <tr>
+      <td>S02</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>0</td>
+      <td>6.0</td>
+    </tr>
+    <tr>
+      <td>S01</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>4</td>
+      <td>0</td>
+      <td>6.0</td>
+    </tr>
+    <tr>
+      <td>S04</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>3</td>
+      <td>0</td>
+      <td>4.5</td>
+    </tr>
+    <tr>
+      <td>S07</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>3</td>
+      <td>0</td>
+      <td>4.5</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<h2>Detected Issue Categories</h2>
+<div class="panel"><table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>issue</th>
+      <th>action</th>
+      <th>count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Duplicate timestamps</td>
+      <td>keep</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Missing 10-minute observations</td>
+      <td>keep</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Outside broad physical screening range</td>
+      <td>review</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Possible sensor flatline</td>
+      <td>keep</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Unusual abrupt changes</td>
+      <td>keep</td>
+      <td>34</td>
+    </tr>
+  </tbody>
+</table></div>
+
+<h2>Engineering Methodology</h2>
+<div class="notice">
+<ul>
+<li>Timestamp, duplicate and observation-gap screening.</li>
+<li>Broad physical plausibility checks.</li>
+<li>Context-aware review of repeated measurements.</li>
+<li>Zero rainfall and zero nighttime solar radiation are not automatically treated as sensor faults.</li>
+<li>Potential abrupt changes are retained for investigation.</li>
+<li>All exclusion recommendations are converted to review actions in this prototype.</li>
+<li>Original raw measurements remain unchanged.</li>
+</ul>
+</div>
+
+<h2>Limitations and Responsible Use</h2>
+<div class="notice">
+The screening system uses preliminary thresholds and heuristic scoring.
+Sensor specifications and local operational context are required for definitive fault diagnosis.
+A flatline can represent genuine environmental stability. An outlier can represent either a fault or a real event.
+The system does not claim supervised predictive accuracy because verified fault labels have not been established.
+</div>
+</main>
+<footer>
+Aeron Systems Assignment | Generated 2026-11-30T10:23:21.335067+00:00<br>
+Environmental Data Quality Screening Prototype
+</footer>
+</body>
+</html>
